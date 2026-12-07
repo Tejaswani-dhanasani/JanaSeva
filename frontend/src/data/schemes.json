@@ -1,0 +1,180 @@
+
+[
+  {
+    "_id": "1",
+    "name": "Annadata Sukhibhava",
+    "category": "Farmers",
+    "description": "Yearly financial support for farmer families to meet the cost of seeds, fertiliser and farm work.",
+    "benefit": "Rs 20,000 per year per farmer family, paid in instalments (state share plus PM-KISAN).",
+    "deliveredBy": "Agriculture Department, Government of Andhra Pradesh",
+    "eligibility": [
+      { "criteria": "Occupation", "condition": "Farmer who owns or legally cultivates land" },
+      { "criteria": "Residence", "condition": "Permanent resident of Andhra Pradesh" },
+      { "criteria": "Land records", "condition": "Name must be in the land records" }
+    ],
+    "documents": ["Aadhaar card", "Land passbook / pattadar passbook", "Bank passbook", "Ration card"],
+    "ineligibility": ["Income tax payers", "Serving or retired government employees (except Group D)", "Institutional landholders"],
+    "steps": ["Visit your Rythu Seva Kendram", "Submit Aadhaar, land and bank details", "Officials verify your records", "Money is sent to your bank account"],
+    "officialLink": "https://www.ap.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": null,
+    "categories": ["farmers"]
+  },
+  {
+    "_id": "2",
+    "name": "Talliki Vandanam",
+    "category": "Students",
+    "description": "Support for mothers or guardians so that every child can go to school.",
+    "benefit": "Rs 15,000 per year for each child studying in classes 1 to 12.",
+    "deliveredBy": "School Education Department, Government of Andhra Pradesh",
+    "eligibility": [
+      { "criteria": "Child", "condition": "Studying in class 1 to 12 in a recognised school" },
+      { "criteria": "Attendance", "condition": "At least 75% attendance" },
+      { "criteria": "Family", "condition": "White ration card family" }
+    ],
+    "documents": ["Mother's Aadhaar card", "Child's school ID", "White ration card", "Mother's bank passbook"],
+    "ineligibility": ["Children with attendance below 75%", "Families without a valid ration card"],
+    "steps": ["Check your name on the school list", "Update bank details with the school", "Get verified by the village or ward secretariat", "Amount is credited to the mother's account"],
+    "officialLink": "https://www.ap.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": 300000,
+    "categories": ["students", "women"]
+  },
+  {
+    "_id": "3",
+    "name": "NTR Bharosa Pension",
+    "category": "Pensions",
+    "description": "Monthly pension for senior citizens, widows, persons with disabilities and other vulnerable people.",
+    "benefit": "Rs 4,000 per month for elderly and widows. Higher amounts for persons with disabilities.",
+    "deliveredBy": "Society for Elimination of Rural Poverty (SERP)",
+    "eligibility": [
+      { "criteria": "Age", "condition": "60 years or above (50 years for some groups)" },
+      { "criteria": "Family", "condition": "Below poverty line family" },
+      { "criteria": "Residence", "condition": "Resident of Andhra Pradesh" }
+    ],
+    "documents": ["Aadhaar card", "Age proof", "Ration card", "Disability or widow certificate, if applicable"],
+    "ineligibility": ["Income tax payers", "Government pensioners", "Families owning a four-wheeler (except taxi)"],
+    "steps": ["Apply at your village or ward secretariat", "Officials verify your details", "Pension is delivered at your home on the 1st of every month"],
+    "officialLink": "https://www.ap.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": 120000,
+    "categories": ["pensions"]
+  },
+  {
+    "_id": "4",
+    "name": "Deepam-2 Free Gas Cylinders",
+    "category": "Women",
+    "description": "Free LPG cylinders every year for eligible households to reduce kitchen costs.",
+    "benefit": "3 free gas cylinders per year.",
+    "deliveredBy": "Civil Supplies Department, Government of Andhra Pradesh",
+    "eligibility": [
+      { "criteria": "Ration card", "condition": "White ration card holder" },
+      { "criteria": "Gas connection", "condition": "Valid LPG connection in the woman's name" }
+    ],
+    "documents": ["Ration card", "Aadhaar card", "LPG consumer number", "Bank passbook"],
+    "ineligibility": ["Households without an LPG connection", "Families without a white ration card"],
+    "steps": ["Book a cylinder as usual with your gas agency", "Pay the amount", "The amount is refunded to your bank account"],
+    "officialLink": "https://www.ap.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": 300000,
+    "categories": ["women"]
+  },
+  {
+    "_id": "5",
+    "name": "Stree Shakti Free Bus Travel",
+    "category": "Women",
+    "description": "Free travel for women in selected APSRTC bus services across the state.",
+    "benefit": "Free bus travel in eligible APSRTC services.",
+    "deliveredBy": "Andhra Pradesh State Road Transport Corporation (APSRTC)",
+    "eligibility": [
+      { "criteria": "Gender", "condition": "Woman or girl" },
+      { "criteria": "Residence", "condition": "Resident of Andhra Pradesh" }
+    ],
+    "documents": ["Aadhaar card or any valid government photo ID showing AP address"],
+    "ineligibility": ["Travel in non-eligible services such as AC and luxury buses", "Travellers outside Andhra Pradesh"],
+    "steps": ["Board an eligible APSRTC bus", "Show your Aadhaar or photo ID to the conductor", "Collect your zero-fare ticket"],
+    "officialLink": "https://www.ap.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": null,
+    "categories": ["women"]
+  },
+  {
+    "_id": "6",
+    "name": "Dr. NTR Vaidya Seva",
+    "category": "Health",
+    "description": "Cashless treatment for serious illnesses at government and network private hospitals.",
+    "benefit": "Free treatment up to the yearly limit set by the government, with no payment at the hospital.",
+    "deliveredBy": "Dr. NTR Vaidya Seva Trust, Government of Andhra Pradesh",
+    "eligibility": [
+      { "criteria": "Family", "condition": "White ration card family" },
+      { "criteria": "Income", "condition": "Family income below the government limit" },
+      { "criteria": "Residence", "condition": "Resident of Andhra Pradesh" }
+    ],
+    "documents": ["Health card or ration card", "Aadhaar card", "Referral from a PHC, if needed"],
+    "ineligibility": ["Families above the income limit", "Treatments not covered under the scheme"],
+    "steps": ["Go to a network hospital or Arogya Mitra desk", "Show your health card and Aadhaar", "Arogya Mitra registers you and sends approval", "Get cashless treatment"],
+    "officialLink": "https://www.ap.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": 500000,
+    "categories": ["health"]
+  },
+  {
+    "_id": "7",
+    "name": "Pradhan Mantri Awas Yojana (PMAY)",
+    "category": "Housing",
+    "description": "Central scheme that helps families without a pucca house to build or buy one.",
+    "benefit": "Financial help for house construction, and interest subsidy on home loans for eligible families.",
+    "deliveredBy": "Ministry of Housing and Urban Affairs with the AP Housing Department",
+    "eligibility": [
+      { "criteria": "House", "condition": "Family does not own a pucca house anywhere in India" },
+      { "criteria": "Income", "condition": "Annual household income within the limit for your group" }
+    ],
+    "documents": ["Aadhaar card", "Income certificate", "Bank passbook", "Land or plot document, if available"],
+    "ineligibility": ["Families already owning a pucca house", "Families that took benefit from any other housing scheme"],
+    "steps": ["Visit your village or ward secretariat", "Submit your application with documents", "Officials inspect and verify", "Sanction is released in stages as the house is built"],
+    "officialLink": "https://pmaymis.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": 600000,
+    "categories": ["housing"]
+  },
+  {
+    "_id": "8",
+    "name": "MGNREGS Rural Employment",
+    "category": "Employment",
+    "description": "Guaranteed wage work for rural families who are willing to do unskilled manual work.",
+    "benefit": "Up to 100 days of paid work per family each year at the notified daily wage.",
+    "deliveredBy": "Rural Development Department, Government of Andhra Pradesh",
+    "eligibility": [
+      { "criteria": "Age", "condition": "18 years or above" },
+      { "criteria": "Residence", "condition": "Adult member of a rural household" },
+      { "criteria": "Willingness", "condition": "Ready to do unskilled manual work" }
+    ],
+    "documents": ["Job card", "Aadhaar card", "Bank or post office passbook", "Passport size photo"],
+    "ineligibility": ["Urban households", "Persons not willing to do manual work"],
+    "steps": ["Apply for a job card at your Gram Panchayat", "Submit a written request for work", "Get work within 15 days", "Wages are paid to your bank account"],
+    "officialLink": "https://nrega.nic.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": null,
+    "categories": ["employment", "farmers"]
+  },
+  {
+    "_id": "9",
+    "name": "Fee Reimbursement for College Students",
+    "category": "Students",
+    "description": "The government pays the college fee for students from eligible families who study degrees or professional courses.",
+    "benefit": "Full or partial tuition fee paid directly to the college, plus a hostel allowance in some cases.",
+    "deliveredBy": "Social Welfare and Higher Education Departments, Government of Andhra Pradesh",
+    "eligibility": [
+      { "criteria": "Course", "condition": "Studying in a recognised college" },
+      { "criteria": "Income", "condition": "Family income of Rs 2.5 lakh per year or less" },
+      { "criteria": "Attendance", "condition": "At least 75% attendance" }
+    ],
+    "documents": ["Aadhaar card", "Income certificate", "Caste certificate", "Admission proof", "Bank passbook"],
+    "ineligibility": ["Families above the income limit", "Students with low attendance"],
+    "steps": ["Register on the scholarship portal", "Upload your documents", "College and officials verify", "Fee is paid to the college"],
+    "officialLink": "https://www.ap.gov.in",
+    "lastUpdated": "2026-06-01",
+    "maxIncome": 250000,
+    "categories": ["students"]
+  }
+]
